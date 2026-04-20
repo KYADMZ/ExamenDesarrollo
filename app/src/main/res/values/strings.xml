@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Examensito</string>
+    <string name="camara">Camara</string>
+    <string name="search">busqueda</string>
+    <string name="music">Musica</string>
+    <string name="info">Informacion</string>"
+    <string name="Informacion">Bienvenid@!</string>
+    <string name="Informacion2">Toma asiento en la hogera y agarra un malvavisco</string>
+    <string name="malvaviscobtn">Tomar un malvavisco</string>
+</resources>
